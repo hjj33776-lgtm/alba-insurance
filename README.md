@@ -1,7 +1,7 @@
 # 알바보험돋보기 — ALBA INSURANCE
 
 > 2026 vs 2027 알바 고용보험 가입 판정기 · 딸깍공방(Pickteller Labs) 무료 웹도구 **P29**
-> 라이브: https://hjj33776-lgtm.github.io/alba-insurance/
+> 라이브: https://alba.pickteller.com/
 
 ## 무엇을 하나
 

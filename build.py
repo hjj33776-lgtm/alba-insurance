@@ -14,11 +14,11 @@ sys.path.insert(0, str(ROOT.parent))
 import pf_mate as M  # noqa: E402
 from brand_marks import mark  # noqa: E402
 
-# 이번 실행은 단독 GitHub Pages 배포(github.io/alba-insurance) — 커스텀 도메인·허브 편입·기존 패밀리 바 수정은 별도 실행.
-SITE_URL = "https://hjj33776-lgtm.github.io/alba-insurance/"
+# 커스텀 도메인(alba.pickteller.com) — 카페24 CNAME + GitHub Pages custom domain + Enforce HTTPS.
+SITE_URL = "https://alba.pickteller.com/"
 HERE = "alba"
 
-# 딸깍공방 패밀리 바 21칩(기존 19개 도구 + 알바보험돋보기 + 허브) — 이 신규 페이지에만 적용.
+# 딸깍공방 패밀리 바 21칩(알바보험돋보기 포함 20개 도구 + 허브) — 20개 사이트 공통.
 TOOLS = [
     ("tax", "환급시계", "tax", "TAXCLOCK"),
     ("forms", "서식자판기", "forms", "FORMS"),
@@ -124,6 +124,7 @@ def main() -> int:
         '    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n</urlset>\n',
         encoding="utf-8")
     (ROOT / ".nojekyll").write_text("", encoding="utf-8")
+    (ROOT / "CNAME").write_text("alba.pickteller.com\n", encoding="utf-8")
     print(f"index.html {len(out)/1024:.1f}KB · 패밀리 칩 {len(TOOLS)}개 · 용어 {len(MATE_WORDS)}개 · SITE_URL {SITE_URL}")
     return 0
 

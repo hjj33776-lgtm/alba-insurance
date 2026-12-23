@@ -6,20 +6,20 @@
 <meta name="color-scheme" content="light">
 <title>알바보험돋보기 — 2026 vs 2027 알바 고용보험 가입 판정기 (월 보수 80만원)</title>
 <meta name="description" content="2027년 1월 1일부터 고용보험 가입 기준이 주 15시간(월 60시간)에서 월 보수 80만원으로 바뀝니다(시행령 개정 예고안·공포 전). 시급과 주 근무시간만 넣으면 2026년·2027년 가입 여부, 예상 고용보험료(근로자 0.9%·사업주 1.15%), 두 일자리 보수 합산 신청 기한, 2027년 이직자 실업급여 하한 68,480원 역전까지 바로 판정. 확인일 2026-12-23.">
-<link rel="canonical" href="https://hjj33776-lgtm.github.io/alba-insurance/">
+<link rel="canonical" href="https://alba.pickteller.com/">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#0D1430">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="알바보험돋보기 ALBA INSURANCE">
 <meta property="og:title" content="알바보험돋보기 — 2027년엔 월 80만원이 고용보험 문턱">
 <meta property="og:description" content="시급·주 근무시간 두 개만 넣으면 2026년(주 15시간·월 60시간)과 2027년(월 보수 80만원) 고용보험 가입을 한 화면에서 비교 판정. 월 보험료·복수 일자리 합산 기한·실업급여 하한 역전까지.">
-<meta property="og:url" content="https://hjj33776-lgtm.github.io/alba-insurance/">
+<meta property="og:url" content="https://alba.pickteller.com/">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://hjj33776-lgtm.github.io/alba-insurance/assets/og.png">
+<meta property="og:image" content="https://alba.pickteller.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="알바보험돋보기 — 2026 vs 2027 고용보험 가입 판정기">
 <meta name="twitter:description" content="주 15시간이 아니라 월 보수 80만원. 시급·주 근무시간으로 2026·2027 가입 판정 + 월 보험료 + 합산 신청 기한.">
-<meta name="twitter:image" content="https://hjj33776-lgtm.github.io/alba-insurance/assets/og.png">
+<meta name="twitter:image" content="https://alba.pickteller.com/assets/og.png">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -424,15 +424,15 @@ select:focus,input[type=number]:focus,input[type=month]:focus,input[type=date]:f
   text-transform:uppercase;display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pf-tool.is-here{border-color:rgba(147,168,255,.7);background:rgba(147,168,255,.16);box-shadow:inset 0 0 0 1px rgba(147,168,255,.22)}
 .pf-tool.is-here .pf-txt i{color:#CBD6FF}
-/* 21칩(허브 + 20개 도구): 3열(7행)·7열(3행)로 딱 나눠 떨어지게 */
-@media (min-width:600px){.pf-family{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
-  .pf-tool{padding:8px 9px;gap:7px}
-  .pf-txt b{font-size:11.8px}.pf-txt i{font-size:8.4px;letter-spacing:.02em}}
-@media (min-width:1000px){.pf-family{grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}
-  .pf-tool{padding:8px 8px;gap:6px}
-  .pf-txt b{font-size:11.2px}.pf-txt i{font-size:7.6px;letter-spacing:0}}
-@media (max-width:599px){.pf-family>.pf-tool:last-child{grid-column:1/-1;justify-content:center}}
-@media (max-width:380px){.pf-family{grid-template-columns:1fr 1fr;gap:6px}.pf-tool{padding:8px 7px;gap:6px}
+/* ── 패밀리 바 21칩(20개 도구 + 허브) ── */
+@media (max-width:767px){.pf-family{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:768px){.pf-family{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1000px){.pf-family{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media (min-width:1240px){.pf-family{grid-template-columns:repeat(5,minmax(0,1fr))}}
+/* 21칩: 20개 도구는 2·4·5열에 꽉 차고, 마지막 허브 칩은 한 줄 전체를 채워 외톨이로 남지 않는다 */
+.pf-family>.pf-tool:last-child:nth-child(odd){grid-column:1/-1!important;justify-content:center!important;align-items:center!important}
+.pf-family>.pf-tool:last-child:nth-child(odd) .pf-txt{align-items:center;text-align:center}
+@media (max-width:380px){.pf-family{gap:6px}.pf-tool{padding:8px 7px;gap:6px}
   .pf-mark svg{width:24px;height:24px}.pf-txt b{font-size:11.4px}.pf-txt i{font-size:8.4px}}
 
 /* ── 토스트 ─────────────────────────────── */
@@ -699,7 +699,7 @@ select:focus,input[type=number]:focus,input[type=month]:focus,input[type=date]:f
 }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"알바보험돋보기 — 2026 vs 2027 알바 고용보험 가입 판정기","url":"https://hjj33776-lgtm.github.io/alba-insurance/","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"고용보험법 제10조(법률 제21473호, 2027-01-01 시행)로 고용보험 가입 기준이 주 15시간(월 60시간)에서 월 보수 80만원(시행령 개정 예고안·공고 제2026-357호, 공포 전)으로 바뀝니다. 시급과 주 소정근로시간으로 월 보수를 계산해 2026년·2027년 가입 여부, 예상 고용보험료, 복수 일자리 보수 합산 신청 기한, 2027년 이직자 구직급여 하한 68,480원과 상한 68,100원의 역전을 판정하는 무료 도구."}
+{"@context":"https://schema.org","@type":"WebApplication","name":"알바보험돋보기 — 2026 vs 2027 알바 고용보험 가입 판정기","url":"https://alba.pickteller.com/","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"고용보험법 제10조(법률 제21473호, 2027-01-01 시행)로 고용보험 가입 기준이 주 15시간(월 60시간)에서 월 보수 80만원(시행령 개정 예고안·공고 제2026-357호, 공포 전)으로 바뀝니다. 시급과 주 소정근로시간으로 월 보수를 계산해 2026년·2027년 가입 여부, 예상 고용보험료, 복수 일자리 보수 합산 신청 기한, 2027년 이직자 구직급여 하한 68,480원과 상한 68,100원의 역전을 판정하는 무료 도구."}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"2027년 1월 1일부터 고용보험 기준이 어떻게 바뀌나요?","acceptedAnswer":{"@type":"Answer","text":"고용보험법 제10조(법률 제21473호)가 2027년 1월 1일부터 시행됩니다. 가입 제외 기준이 '주 소정근로 15시간 미만 또는 1개월 60시간 미만'에서 '1개월 보수 80만원 미만'으로 바뀝니다(월 보수 80만원은 고용보험법 시행령 개정 예고안·고용노동부 공고 제2026-357호 기준으로, 2026-12-23 현재 공포 전입니다). 3개월 이상 계속 근로, 일용근로자, 두 곳 이상 일자리 보수 합산(본인 신청), 2027년 1월 1일 전 가입자는 예외·경과조치로 적용됩니다."}},{"@type":"Question","name":"월 보수 80만원은 확정됐나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 2026-12-23 18:00 기준 고용보험법 시행령 일부개정령안(고용노동부 공고 제2026-357호, 2026-07-10 입법예고)은 법제처 심사 완료·차관회의(2026-12-22)까지 갔지만 공포 기록이 없습니다. 이 도구는 80만원을 '입법예고안·시행령 공포 전' 기준으로 표시하며, 공포되면 금액을 다시 확인해 갱신합니다. 고용보험법 제10조의 2027-01-01 시행 자체는 이미 확정된 법률입니다."}},{"@type":"Question","name":"주 15시간 미만인데 월 80만원을 넘으면 가입되나요?","acceptedAnswer":{"@type":"Answer","text":"네. 2027년부터는 근로시간이 아니라 월 보수로 판정하므로, 주 12시간이라도 시급 15,343원 이상이면 월 보수가 800,000원을 넘어 고용보험에 가입됩니다. 2026년에는 주 15시간(월 60시간) 미만이라 제외됩니다. 1개월 보수는 소득세법상 근로소득에서 비과세를 뺀 금액이며 주휴수당·연장수당이 포함됩니다."}},{"@type":"Question","name":"주 15시간 이상인데 월 보수가 80만원이 안 되면 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"2027년에는 월 보수 80만원 미만이라 제외될 수 있습니다. 예를 들어 주휴수당이 없는 5인 미만 사업장에서 주 15~17시간 일하면 2026년(주 15시간 이상)에는 가입되지만 2027년에는 80만원에 못 미칠 수 있습니다. 다만 같은 사업장에서 3개월 이상 계속 근무하면 보수와 상관없이 가입되고, 2027년 1월 1일 전에 가입한 사람은 최초 이직 전까지 종전 기준으로 자격이 유지됩니다."}},{"@type":"Question","name":"두 곳 이상에서 일하면 보수를 합산할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"2027년부터 두 일자리 각각의 월 보수가 80만원 미만이어도 합계가 80만원 이상이면 본인 신청으로 고용보험에 가입할 수 있습니다(고용보험법 제10조 제2항 제3호). 신청 기한은 보수 합산의 대상이 되는 달의 다음 달 1일부터 기산하여 3개월이 되는 달의 말일까지이고, 보수 합산액이 소득기준 이상이 되는 날부터 피보험자격을 취득합니다. 2026년에는 보수 합산 제도가 없습니다."}},{"@type":"Question","name":"2027년에 이직하면 실업급여는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"2027년 1월 1일 이후 이직한 1일 8시간 근로자의 구직급여 하한은 하루 68,480원(2027 최저시급 10,700원 × 8시간 × 80%)으로, 2026년 66,048원보다 2,432원 오릅니다. 반면 현행 시행령상 상한은 하루 68,100원(기초일액 상한 113,500원 × 60%)이라 하한이 상한보다 380원 높습니다. 이때는 고용보험법 제46조 제2항에 따라 60%로 계산한 금액이 하한보다 낮으면 하한을 지급합니다. 상한을 하한의 103%로 연동하는 시행령 개정안(약 70,568원)은 2026-12-23 기준 공포 전입니다."}}]}
@@ -1964,7 +1964,7 @@ select:focus,input[type=number]:focus,input[type=month]:focus,input[type=date]:f
     if (toastTimer) clearTimeout(toastTimer);
     toastTimer = setTimeout(function () { t.classList.remove('show'); }, 2400);
   }
-  var SITE_URL = 'https://hjj33776-lgtm.github.io/alba-insurance/';
+  var SITE_URL = 'https://alba.pickteller.com/';
 
   /* ── 체크리스트 (localStorage) ──────────────────────────────── */
   function loadChecks() {

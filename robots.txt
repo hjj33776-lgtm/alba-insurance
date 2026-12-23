@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hjj33776-lgtm.github.io/alba-insurance/sitemap.xml
+Sitemap: https://alba.pickteller.com/sitemap.xml

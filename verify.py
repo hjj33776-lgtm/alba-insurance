@@ -3,7 +3,7 @@
 
 사용:
   python3 work/venture/alba_insurance/verify.py                  # 로컬 (index.html + 로컬 서버)
-  python3 work/venture/alba_insurance/verify.py --live           # https://hjj33776-lgtm.github.io/alba-insurance/
+  python3 work/venture/alba_insurance/verify.py --live           # https://alba.pickteller.com/
   python3 work/venture/alba_insurance/verify.py --live <URL>
 """
 from __future__ import annotations
@@ -28,7 +28,7 @@ from playwright.sync_api import sync_playwright  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent
 PORT = 8976
-LIVE = "https://hjj33776-lgtm.github.io/alba-insurance/"
+LIVE = "https://alba.pickteller.com/"
 SITE_URL = LIVE
 SHOTS = ROOT / "screenshots"
 
@@ -193,7 +193,7 @@ REQUIRED_PHRASES = [
     "공포 전", "입법예고안", "예고안", "차관회의", "법제처 심사",
     "exit.pickteller.com", "payout.pickteller.com", "seller.pickteller.com", "pickteller.com",
     "A4", "공유 텍스트", "localStorage",
-    "https://hjj33776-lgtm.github.io/alba-insurance/",
+    "https://alba.pickteller.com/",
 ]
 
 
@@ -395,7 +395,7 @@ def browser_checks(base: str, rep: Report, live: bool):
         pg.wait_for_timeout(1100)
 
         rep.check(not errs, "브라우저: 콘솔·페이지 오류 0", str(errs[:3]))
-        allowed_hosts = {"127.0.0.1", "cdn.jsdelivr.net", "hjj33776-lgtm.github.io"}
+        allowed_hosts = {"127.0.0.1", "cdn.jsdelivr.net", "alba.pickteller.com"}
         ext = hosts - allowed_hosts
         rep.check(not ext, "브라우저: 외부 요청은 웹폰트뿐", str(sorted(ext)))
 

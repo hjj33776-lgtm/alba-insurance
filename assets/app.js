@@ -414,7 +414,7 @@
     if (toastTimer) clearTimeout(toastTimer);
     toastTimer = setTimeout(function () { t.classList.remove('show'); }, 2400);
   }
-  var SITE_URL = 'https://hjj33776-lgtm.github.io/alba-insurance/';
+  var SITE_URL = 'https://alba.pickteller.com/';
 
   /* ── 체크리스트 (localStorage) ──────────────────────────────── */
   function loadChecks() {
