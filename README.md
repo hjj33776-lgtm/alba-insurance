@@ -1,7 +1,8 @@
 # 알바보험돋보기 — ALBA INSURANCE
 
 > 2026 vs 2027 알바 고용보험 가입 판정기 · 딸깍공방(Pickteller Labs) 무료 웹도구 **P29**
-> 라이브: https://alba.pickteller.com/
+> 라이브: https://alba.pickteller.com/ (구 https://hjj33776-lgtm.github.io/alba-insurance/ → 301)
+> 2026-12-24: 카페24 별칭 CNAME `alba` → `hjj33776-lgtm.github.io` · GitHub Pages custom domain · Let's Encrypt TLS(만료 2027-03-24) · Enforce HTTPS(HTTP→HTTPS 301) · GSC 속성 등록·sitemap 성공(발견 1)·색인 요청 · 허브 20종 편입 · 패밀리 바 21칩 통일
 
 ## 무엇을 하나
 
@@ -27,6 +28,8 @@
 | `assets/app.js` | 계산 엔진 `window.AlbaInsurance` (judge/pay/deadline/shareText) + 렌더·입력·체크리스트(localStorage) |
 | `assets/og.png` | OG 이미지 1200×630 (`tools/og_shot.py` 생성) |
 | `verify.py` | 자체 검수 — 정적 문구·구조, 독립 파이썬 참조 모델 전수 대조, 브라우저 조작·폭(320~1440)·다크모드·강제반전·인쇄 PDF·라이브 자산 |
+| `CNAME` | `alba.pickteller.com` (GitHub Pages custom domain) |
+| `google0a0da08af174e792.html` | Google Search Console HTML 소유권 확인 파일 |
 | `shots.py` | 로컬 스크린샷(전 폭·상태별·다크모드) |
 | `tools/live_shots.py` | 라이브 스크린샷(`screenshots/live_*.png`) |
 | `tools/og_shot.py` | OG 이미지 생성 |
