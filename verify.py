@@ -193,7 +193,7 @@ REQUIRED_PHRASES = [
     "공포 전", "입법예고안", "예고안", "차관회의", "법제처 심사",
     "exit.pickteller.com", "payout.pickteller.com", "seller.pickteller.com", "pickteller.com",
     "A4", "공유 텍스트", "localStorage",
-    "https://alba.pickteller.com/",
+    "https://alba.pickteller.com/", "https://move.pickteller.com/",
 ]
 
 
@@ -219,9 +219,9 @@ def static_checks(html: str, rep: Report):
     rep.check('<meta property="og:image" content="' + SITE_URL + 'assets/og.png">' in html, "정적: og:image = 배포 URL/assets/og.png")
     rep.check('<meta name="twitter:image" content="' + SITE_URL + 'assets/og.png">' in html, "정적: twitter:image")
     rep.check("http://" not in html.replace("http://www.w3.org", ""), "정적: http:// 링크 0")
-    # 패밀리 바 21칩
+    # 패밀리 바 22칩
     fam = html.split('<nav class="pf-family"')[1].split("</nav>")[0] if '<nav class="pf-family"' in html else ""
-    rep.check(fam.count('class="pf-tool') == 21, "정적: 패밀리 바 21칩", str(fam.count('class="pf-tool')))
+    rep.check(fam.count('class="pf-tool') == 22, "정적: 패밀리 바 22칩", str(fam.count('class="pf-tool')))
     rep.check(fam.count("is-here") == 1 and "알바보험돋보기 — 알바보험돋보기" in fam, "정적: 패밀리 바 is-here 1개 = 알바보험돋보기")
     for sub in ["tax", "forms", "quote", "payout", "seller", "homeshop", "care", "stay", "pension",
                 "chairstack", "benefit", "saju", "vitals", "imo", "exit", "lighthouse", "jeonse", "customs", "rental"]:
@@ -582,7 +582,7 @@ def browser_checks(base: str, rep: Report, live: bool):
         notice = txt(pg, "#notice")
         rep.check("고용노동부·근로복지공단의 공식 서비스가 아닌 참고용 판정" in notice and "확정되지 않은 항목" in notice and "입법예고안은 바뀔 수 있어요" in notice,
                   "면책: 고지·미확정 항목 명시")
-        rep.check(pg.locator(".pf-family .pf-tool").count() == 21 and pg.locator(".pf-family .pf-tool.is-here").count() == 1, "패밀리 바: 21칩 · is-here 1개")
+        rep.check(pg.locator(".pf-family .pf-tool").count() == 22 and pg.locator(".pf-family .pf-tool.is-here").count() == 1, "패밀리 바: 22칩 · is-here 1개")
         # 패밀리 칩 이름 말줄임 0 (넘친 칩 텍스트 검사)
         ell = pg.evaluate("""() => Array.from(document.querySelectorAll('.pf-family .pf-txt b, .pf-family .pf-txt i'))
             .filter(el => el.scrollWidth > el.clientWidth + 1).map(el => el.textContent)""")
